@@ -8,6 +8,9 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
+
+
+
 namespace class_work
 {
     public partial class Form1 : Form
@@ -144,7 +147,56 @@ namespace class_work
 
         }
 
+
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
+        private void textBox3_TextChanged_1(object sender, EventArgs e)
+        {
+
+        }   
+
         private void groupBox4_Enter(object sender, EventArgs e)
+        {
+
+        }
+
+
+        DataOperations _clsdataOper = new DataOperations();
+
+        Form1(DataOperations clsdataOper)
+        {
+            _clsdataOper = clsdataOper;
+        }
+
+        private void picPersonal_Click(object sender, EventArgs e)
+        {
+            openFileDialog1.ShowDialog(this);
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            GetData("");
+        }
+
+        private void GetData(string v)
+        {
+            throw new NotImplementedException();
+        }
+
+        ///// private void (object sender, EventArgs e)
+        ///   {
+        ///      dgvStudents.DataSource = _clsdataOper.GetData("Select * rom Students");
+        ///   }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            _clsdataOper.SavaAll();
+        }
+
+        private void elementHost1_ChildChanged(object sender, System.Windows.Forms.Integration.ChildChangedEventArgs e)
         {
 
         }
